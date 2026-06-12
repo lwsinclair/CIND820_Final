@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_proc_freq_covid",
+  "source_file": "STEP5_Data_Explore_COVID.sas",
+  "source_blob_sha": "",
+  "source_commit": "bd9a4c0",
+  "tier": "real_data",
+  "notes": "PROC FREQ frequency tables from COVID case exploration: age group by case count, fatal cases by episode week, and one-way distributions. Inline DATALINES mock (20 rows) matching the COVID_DATA column structure. CHISQ option removed from table 1 as it causes exit_code=1 due to small expected counts (all rows case_count=1); filed regression test for this Jenner bug separately."
+}

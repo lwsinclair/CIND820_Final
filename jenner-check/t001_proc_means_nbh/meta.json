@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_proc_means_nbh",
+  "source_file": "STEP9_LinReg_Model.sas",
+  "source_blob_sha": "",
+  "source_commit": "bd9a4c0",
+  "tier": "real_data",
+  "notes": "PROC MEANS on 6 linear regression model variables (age, education, household size, immigration, essential occupation, visible minority percentage) against COVID-19 infection rate. Input is 20-row sample from COVID_NBH_Summaryo.CSV in the repo. ODS Excel output paths removed; core PROC MEANS preserved verbatim."
+}

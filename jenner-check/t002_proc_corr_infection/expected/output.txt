@@ -1,0 +1,25 @@
+                    The CORR Procedure
+          12 Variables:    P_AGE_00_to_19   P_AGE_20_to_39   P_AGE_40_to_64   P_AGE_65_up   P_EDU_College_Trades   P_EDU_HS_Lower   P_HH_5_Persons   P_IMM_Yes   P_INC_25000_50000   P_INC_50000_99999   P_OCC_Ess_Yes   P_VM_Yes
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+P_AGE_00_to_19              20   0.21012   0.03649   4.20238   0.13308   0.29359
+P_AGE_20_to_39              20   0.25924   0.04952   5.18471   0.17366   0.36097
+P_AGE_40_to_64              20   0.35157   0.02611   7.03137   0.31149   0.39589
+P_AGE_65_up                 20   0.17894   0.04225   3.57873   0.10803   0.27859
+P_EDU_College_Trades        20   0.25921   0.03965   5.18411   0.15385   0.31277
+P_EDU_HS_Lower              20   0.33239   0.10689   6.64788   0.10943   0.53333
+P_HH_5_Persons              20   0.10051   0.05475   2.01025   0.02532   0.22419
+P_IMM_Yes                   20   0.42612   0.10360   8.52236   0.20872   0.65197
+P_INC_25000_50000           20   0.20368   0.05093   4.07366   0.08939   0.29099
+P_INC_50000_99999           20   0.32053   0.04947   6.41051   0.20391   0.38563
+P_OCC_Ess_Yes               20   0.49901   0.10887   9.98022   0.29019   0.70877
+P_VM_Yes                    20   0.38241   0.22404   7.64830   0.11973   0.86363
+INFECTION_RATE              20   0.04225   0.02277   0.84500   0.01700   0.08900
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+          P_AGE_00_to_19P_AGE_20_to_39P_AGE_40_to_64P_AGE_65_upP_EDU_College_TradesP_EDU_HS_LowerP_HH_5_Persons P_IMM_YesP_INC_25000_50000P_INC_50000_99999P_OCC_Ess_Yes  P_VM_Yes
+--------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+infection_rate   0.56296         .         .         .         .         .         .         .         .         .         .         .
+            0.0098         .         .         .         .         .         .         .         .         .         .         .
+

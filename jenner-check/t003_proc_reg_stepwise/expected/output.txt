@@ -1,0 +1,34 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: infection_rate                                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4         0.00937      0.00234     73.40    <.0001
+Error                  15         0.00048      0.00003                    
+Corrected Total        19         0.00985                                 
+
+Root MSE           0.00565    R-Square            0.9514
+Dependent Mean       0.04225    Adj R-Sq            0.9384
+Coeff Var         13.37049    AIC             -144.04693
+
+                         Parameter Estimates                          
+
+Variable              DF  Estimate  Standard Error   t Value  Pr > |t|
+--------------  --------  --------  --------------  --------  --------
+Intercept              1  -0.06506         0.01453     -4.48    0.0004
+p_vm_yes               1   0.05983         0.01708      3.50    0.0032
+p_age_65_up            1   0.08307         0.04128      2.01    0.0625
+p_occ_ess_yes          1   0.24930         0.07535      3.31    0.0048
+p_edu_hs_lower         1  -0.16496         0.06032     -2.73    0.0153
+
+           Summary of Forward Selection Selection           
+
+    Step  Variable Entered/Removed  Variable          Pr > F
+--------  ------------------------  --------------  --------
+       1  Entered                   p_vm_yes          <.0001
+       2  Entered                   p_age_65_up       0.0062
+       3  Entered                   p_occ_ess_yes     0.1050
+       4  Entered                   p_edu_hs_lower    0.0153
+
+

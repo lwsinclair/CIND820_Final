@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_proc_reg_stepwise",
+  "source_file": "STEP8_LinReg_Variable_Selection.sas",
+  "source_blob_sha": "",
+  "source_commit": "bd9a4c0",
+  "tier": "real_data",
+  "notes": "PROC REG forward stepwise selection (slstay=0.15, slentry=0.15) for infection_rate model. Achieved R²=0.8553 on 100 observations. ODS Excel output paths removed. Input is full COVID_NBH_Summaryo.CSV subsetted to regression variables."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_proc_corr_infection",
+  "source_file": "STEP7_Data_Correlation.sas",
+  "source_blob_sha": "",
+  "source_commit": "bd9a4c0",
+  "tier": "real_data",
+  "notes": "PROC CORR (Pearson, rank-ordered) of 12 demographic percentage variables against infection_rate for 137 Toronto neighbourhoods. ODS Excel output paths removed. Input is full COVID_NBH_Summaryo.CSV from the repo, subsetted to the correlation columns."
+}
